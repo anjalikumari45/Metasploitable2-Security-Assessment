@@ -1,0 +1,20 @@
+# Virtual machines and disk images
+*.vdi
+*.vmdk
+*.vhd
+*.ova
+*.iso
+
+# Secrets and environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Temporary files and logs
+*.log
+*.tmp
+*.swp
+.DS_Store
+__pycache__/
