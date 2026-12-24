@@ -1,0 +1,9 @@
+Server:		103.47.15.162
+Address:	103.47.15.162#53
+
+Non-authoritative answer:
+Name:	nmap.org
+Address: 50.116.1.184
+Name:	nmap.org
+Address: 2600:3c01:e000:3e6::6d4e:7061
+
